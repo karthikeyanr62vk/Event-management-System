@@ -16,7 +16,16 @@ Backend: Java (Servlets/JSP or Core Java depending on your setup)
 Database: MySQL
 Version Control: Git & GitHub
 📂 Folder Structure
-Event-management-System/ │-- frontend/ # UI (HTML/CSS/JS) │ ├── index.html │ ├── style.css │ └── script.js │ │-- backend/ # Java source code │ ├── src/ │ └── Main.java │ │-- database/ # SQL scripts │ └── schema.sql │ └── README.md # Documentation
+Event-management-System/ │-- frontend/ # UI (HTML/CSS/JS) │ 
+├── index.html │
+├── style.css │ 
+└── script.js │
+│-- backend/ # Java source code │
+├── src/ │ └── Main.java │
+│-- database/ # SQL scripts │
+└── schema.sql │
+└── README.md
+# Documentation
 
 ⚙️ Setup Instructions
 1. Clone the Repository
@@ -51,4 +60,3 @@ This project is licensed under the MIT License.
 
 👨‍💻 Author
 Karthikeyan R
-
